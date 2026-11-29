@@ -1,0 +1,4 @@
+index,cohort,public,center,y,age,sex,T2,DWI,ADC,T1,masks
+0,siteA,0,,1,66,1,/data/case000/T2.nii.gz,/data/case000/DWI.nii.gz,/data/case000/ADC.nii.gz,/data/case000/T1.nii.gz,/data/case000/tumor.nii.gz
+1,siteA,0,,0,71,0,/data/case001/T2.nii.gz,,/data/case001/ADC.nii.gz,/data/case001/T1.nii.gz,/data/case001/tumor.nii.gz
+2,siteB,1,siteB,0,58,1,/data/case002/T2.nii.gz,,,,/data/case002/tumor.nii.gz

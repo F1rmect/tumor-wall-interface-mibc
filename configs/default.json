@@ -1,0 +1,73 @@
+{
+  "seed": 26091417,
+  "folds": 5,
+  "split_seed": 10700,
+  "frame_size": 224,
+  "grid_size": 28,
+  "n4_iterations": 20,
+  "localizer": {
+    "epochs": 200,
+    "iterations_per_epoch": 100,
+    "validation_iterations": 5,
+    "gpu_memory_gb": 8,
+    "workers": 4,
+    "proposal_probability": 0.1,
+    "minimum_component_mm3": 30,
+    "maximum_components": 3,
+    "mask_probability": 0.5
+  },
+  "views": {
+    "margins_mm": [10, 20],
+    "minimum_width_mm": 50,
+    "embedding_weights": [0.5, 0.25, 0.25]
+  },
+  "zones": {
+    "names": ["core", "margin", "peritumoral"],
+    "margin_mm": 2.7,
+    "peritumoral_mm": 10.7
+  },
+  "radiomics": {
+    "minimum_coverage": 0.5,
+    "roi_shape": [48, 160, 160],
+    "full_field_shape": [64, 256, 256],
+    "components": 64
+  },
+  "model": {
+    "clinical_bound": 0.25,
+    "fusion_weight": 0.125,
+    "tab_hidden": 64,
+    "tab_dropout": 0.3
+  },
+  "train": {
+    "epochs": 24,
+    "warmup_epochs": 2,
+    "batch_size": 2,
+    "train_slices": 8,
+    "encoder_chunk": 16,
+    "loader_workers": 2,
+    "backbone_lr": 2e-05,
+    "head_lr": 0.0003,
+    "weight_decay": 0.01,
+    "gradient_clip": 5.0,
+    "sequence_dropout": 0.15,
+    "public_weight": 0.25,
+    "segmentation_weight": 0.1,
+    "tabular_loss_weight": 0.5,
+    "rotation_deg": 15.0,
+    "elastic_sigma_px": 5.0,
+    "elastic_alpha_px": 18.0
+  },
+  "run_seed_offsets": {
+    "1": 1007,
+    "2": 2007,
+    "3": 3007
+  },
+  "evaluation": {
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20261011,
+    "noninferiority_margin": 0.05,
+    "probability_threshold": 0.5,
+    "size_cutoff_mm": 30,
+    "secondary_cutoffs_mm": [20, 50]
+  }
+}
