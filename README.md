@@ -8,7 +8,7 @@ ImageNet-pretrained ConvNeXt-Tiny, pools the features over the tumor and the sur
 slices of each sequence. A radiomics branch uses handcrafted features of the tumor and of the tumor–wall interface.
 The two logits are added to give the patient probability.
 
-![Framework of the model: the logits of an image branch (shared encoder, zone pooling, attention MIL, T2WI-anchored fusion) and a radiomics branch are added and give the probability of MIBC](docs/framework.png)
+![Framework of the model: the logits of an image branch (shared encoder, zone pooling, attention MIL, T2WI-anchored fusion) and a radiomics branch are added and give the probability of MIBC](docs/fig.png)
 
 *Framework of the model. Zones relative to the tumor boundary: core, more than 2.7 mm inside; margin, within 2.7 mm;
 peritumoral, 2.7 to 10.7 mm outside. Shells: 1, 2–4, and 4–8 voxels outside the tumor. MIL, multiple-instance learning;
