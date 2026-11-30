@@ -1,7 +1,7 @@
 # Tumor–wall interface learning for muscle-invasive bladder cancer on non-contrast MRI
 
 Code of the model that estimates the probability of muscle-invasive bladder cancer (MIBC) from non-contrast MRI
-(T2WI, DWI, ADC, unenhanced T1WI; T2WI is required).
+(T2WI, DWI, ADC, unenhanced T1WI).
 
 The model has two branches. An image branch encodes axial slices and tumor-centered T2WI views with a shared
 ImageNet-pretrained ConvNeXt-Tiny, pools the features over the tumor and the surrounding tissue, and aggregates the
